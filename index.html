@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lễ Thành Hôn - Elise &amp; Julian</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&amp;family=Epilogue:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "on-tertiary-fixed-variant": "#574500",
+                "surface-container-high": "#eae8e4",
+                "surface-tint": "#516258",
+                "on-primary": "#ffffff",
+                "on-primary-fixed-variant": "#394b41",
+                "inverse-on-surface": "#f2f0ed",
+                "on-secondary": "#ffffff",
+                "on-background": "#1b1c1a",
+                "on-secondary-container": "#795354",
+                "surface-bright": "#fbf9f5",
+                "on-surface": "#1b1c1a",
+                "tertiary-fixed": "#ffe088",
+                "error": "#ba1a1a",
+                "on-tertiary-container": "#4f3e00",
+                "on-surface-variant": "#434844",
+                "on-secondary-fixed-variant": "#603d3e",
+                "primary-fixed": "#d4e7da",
+                "surface-container-low": "#f5f3ef",
+                "inverse-surface": "#30312e",
+                "on-primary-container": "#32433a",
+                "secondary-fixed": "#ffdad9",
+                "outline": "#737874",
+                "surface-variant": "#e4e2de",
+                "secondary": "#7b5455",
+                "on-error-container": "#93000a",
+                "secondary-fixed-dim": "#ecbbba",
+                "on-tertiary": "#ffffff",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed": "#241a00",
+                "inverse-primary": "#b8cbbf",
+                "tertiary": "#735c00",
+                "error-container": "#ffdad6",
+                "outline-variant": "#c3c8c3",
+                "tertiary-container": "#cca830",
+                "primary-fixed-dim": "#b8cbbf",
+                "surface-dim": "#dbdad6",
+                "primary": "#516258",
+                "surface-container-highest": "#e4e2de",
+                "secondary-container": "#fdcbcb",
+                "surface-container-lowest": "#ffffff",
+                "background": "#fbf9f5",
+                "primary-container": "#9db0a4",
+                "surface-container": "#efeeea",
+                "on-primary-fixed": "#0e1f17",
+                "surface": "#fbf9f5",
+                "on-secondary-fixed": "#2f1314",
+                "tertiary-fixed-dim": "#e9c349"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.125rem",
+                "lg": "0.25rem",
+                "xl": "0.5rem",
+                "full": "0.75rem"
+            },
+            "spacing": {
+                "stack-lg": "80px",
+                "stack-sm": "16px",
+                "container-max": "1200px",
+                "unit": "8px",
+                "gutter": "24px",
+                "stack-md": "32px",
+                "margin-mobile": "20px",
+                "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                "display-lg-mobile": ["Playfair Display"],
+                "body-md": ["Epilogue"],
+                "caption": ["Epilogue"],
+                "display-lg": ["Playfair Display"],
+                "label-md": ["Epilogue"],
+                "headline-md": ["Playfair Display"],
+                "headline-lg": ["Playfair Display"],
+                "body-lg": ["Epilogue"]
+            },
+            "fontSize": {
+                "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600"}],
+                "label-md": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                "headline-lg": ["48px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                "body-lg": ["18px", {"lineHeight": "1.6", "letterSpacing": "0.01em", "fontWeight": "300"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-panel {
+            background: rgba(251, 249, 245, 0.85);
+            backdrop-filter: blur(8px);
+        }
+        .nav-link-active {
+            border-bottom: 1px solid #516258;
+            padding-bottom: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex justify-between items-center px-6 md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<span class="font-display-lg text-headline-md text-primary tracking-tight">ELISE &amp; JULIAN</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#story">Our Story</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#gallery">Gallery</a>
+<a class="font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors" href="#events">Events</a>
+<a class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md text-label-md uppercase tracking-widest hover:bg-primary-container transition-all" href="#rsvp">RSVP Now</a>
+</div>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Elise and Julian on a golden beach" class="w-full h-full object-cover scale-105" src="https://lh3.googleusercontent.com/aida/ADBb0uheq6791ExefjZhlvPimnjGO5nB42Vk2Gw1pdDX61eKZQqmDSN4ZeZl5TBPAtGidaCpMdkHrx7KwGpjVIR_CosNctdvqA0C3iIvmJQo4eCMXqLZfKzfK5aX1UxMGeHKEmKIPYFv2vq54M0RrYWZGPyn-DwjoxqTTJHfuiLrOHPgS69NvYWXh9RD3g9QtjzFlyEF_QcIU3vCEUUsUvJApx29yNMViU91nOA_haCP80YasnUM4TEZBUr50dmC"/>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile text-white">
+<p class="font-label-md text-label-md uppercase tracking-[0.4em] mb-6 animate-pulse">Save The Date</p>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-4 drop-shadow-lg">Elise &amp; Julian</h1>
+<p class="font-headline-md text-headline-md mb-12 italic opacity-90">14 . 12 . 2024</p>
+<!-- Countdown -->
+<div class="flex gap-4 md:gap-8 justify-center items-center bg-white/10 backdrop-blur-md p-6 md:p-10 rounded-xl border border-white/20" id="countdown">
+<div class="flex flex-col">
+<span class="font-display-lg text-3xl md:text-5xl" id="days">00</span>
+<span class="font-label-md text-xs uppercase tracking-widest">Ngày</span>
+</div>
+<div class="w-px h-12 bg-white/20"></div>
+<div class="flex flex-col">
+<span class="font-display-lg text-3xl md:text-5xl" id="hours">00</span>
+<span class="font-label-md text-xs uppercase tracking-widest">Giờ</span>
+</div>
+<div class="w-px h-12 bg-white/20"></div>
+<div class="flex flex-col">
+<span class="font-display-lg text-3xl md:text-5xl" id="minutes">00</span>
+<span class="font-label-md text-xs uppercase tracking-widest">Phút</span>
+</div>
+<div class="w-px h-12 bg-white/20"></div>
+<div class="flex flex-col">
+<span class="font-display-lg text-3xl md:text-5xl" id="seconds">00</span>
+<span class="font-label-md text-xs uppercase tracking-widest">Giây</span>
+</div>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+<span class="material-symbols-outlined text-white text-3xl">keyboard_double_arrow_down</span>
+</div>
+</header>
+<!-- Story Section -->
+<section class="py-stack-lg px-margin-mobile max-w-container-max mx-auto" id="story">
+<div class="text-center mb-stack-md reveal">
+<h2 class="font-display-lg text-headline-lg text-primary mb-4">Câu Chuyện Của Chúng Mình</h2>
+<div class="w-24 h-px bg-tertiary-container mx-auto"></div>
+</div>
+<div class="relative max-w-3xl mx-auto mt-20">
+<!-- Central Line -->
+<div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-outline-variant/50 hidden md:block"></div>
+<!-- Story Node 1 -->
+<div class="mb-24 flex flex-col md:flex-row items-center reveal">
+<div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest mb-2 block">Tháng 6, 2020</span>
+<h3 class="font-headline-md text-headline-md mb-4 text-primary-container">Lần Đầu Gặp Gỡ</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed">Một buổi chiều vàng tại quán cà phê quen thuộc, ánh mắt đôi ta vô tình chạm nhau. Chỉ là một lời chào ngượng ngùng nhưng lại là khởi đầu cho cả một hành trình dài.</p>
+</div>
+<div class="relative z-10 w-4 h-4 rounded-full bg-primary border-4 border-surface ring-4 ring-primary-fixed hidden md:block"></div>
+<div class="md:w-1/2 md:pl-12 flex justify-start">
+<div class="w-full h-64 bg-surface-container rounded-xl overflow-hidden shadow-sm border border-outline-variant/30">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A cinematic, softly lit scene in a rustic coffee shop with golden afternoon light streaming through large windows. Two young people are seen from a distance sharing a shy glance. The aesthetic is high-end editorial, featuring a warm palette of wood and soft sage green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2quGDy0ImgCD-V9bucJpT3VtpLt0_sZ_7N9xdns_Y_sN5S8tBw2RNbKzJLp6IT-B5WkD-pL9jf6eptdRZcRdZAm5zXsb3nqv91xmmxxaeKinS82Q37ErCnuhBS2zGOOkl1ywqP4_smDXReppKzyeNmz6a9TbxVvuyo1LB-Vj8vHODZzrVQas0Bll71C_0M5HeMMm9UmWziNma_Ez1NsgPAow89nBqRV34adB9sw2Aiym8hwmyxsatV5gcOJseK6qttzRdkmLxocD_"/>
+</div>
+</div>
+</div>
+<!-- Story Node 2 -->
+<div class="mb-24 flex flex-col md:flex-row-reverse items-center reveal">
+<div class="md:w-1/2 md:pl-12 md:text-left mb-6 md:mb-0">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest mb-2 block">Tháng 9, 2020</span>
+<h3 class="font-headline-md text-headline-md mb-4 text-primary-container">Buổi Hẹn Đầu Tiên</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed">Dưới ánh đèn lung linh của thành phố, chúng mình đã cùng nhau dạo bước và trò chuyện thâu đêm. Những tiếng cười giòn tan làm tan biến mọi khoảng cách.</p>
+</div>
+<div class="relative z-10 w-4 h-4 rounded-full bg-primary border-4 border-surface ring-4 ring-primary-fixed hidden md:block"></div>
+<div class="md:w-1/2 md:pr-12 flex justify-end">
+<div class="w-full h-64 bg-surface-container rounded-xl overflow-hidden shadow-sm border border-outline-variant/30">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="A romantic night scene in a beautifully lit city garden. Strings of fairy lights hang from ancient trees, creating a soft bokeh effect. The atmosphere is warm and intimate, focusing on the sophisticated details of an elegant evening walk. The color palette emphasizes warm golds and deep forest greens." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwczn62OIbpvMes5qBpBnc9m8n0pEeXCgCXaXFeR8n-GVr5qbFQAb4g3i7IIdAkUKwPRdaaB9asDOBKGP3DhTLQ5bGM-WnU1UpoqQa6SyVpDOH4DChotrQrHlFxjevYQVRn5e7TAGrcN9cXtb6MqXGCSfGgx2eetRT8EEvpRCffWn5qVuYkpDpY_qweRpExlMGSuMHM3Ij7n4kIT1ghTfVQ5okqbJpV_iQqVOxg-7J05bsVVJwLY4ZK5Pb-3sCsbrSsm6YHWo-zE2g"/>
+</div>
+</div>
+</div>
+<!-- Story Node 3 -->
+<div class="flex flex-col md:flex-row items-center reveal">
+<div class="md:w-1/2 md:pr-12 md:text-right mb-6 md:mb-0">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest mb-2 block">Tháng 12, 2023</span>
+<h3 class="font-headline-md text-headline-md mb-4 text-primary-container">Lời Cầu Hôn</h3>
+<p class="text-on-surface-variant font-body-md leading-relaxed">Tại đỉnh núi cao đầy tuyết trắng, anh đã quỳ xuống và hỏi "Em có muốn cùng anh già đi không?". Và câu trả lời là một nụ hôn nồng cháy giữa trời đông.</p>
+</div>
+<div class="relative z-10 w-4 h-4 rounded-full bg-primary border-4 border-surface ring-4 ring-primary-fixed hidden md:block"></div>
+<div class="md:w-1/2 md:pl-12 flex justify-start">
+<div class="w-full h-64 bg-surface-container rounded-xl overflow-hidden shadow-sm border border-outline-variant/30">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="An editorial style landscape photograph of a couple on a majestic snow-covered peak at sunrise. The lighting is high-key and ethereal, with soft pink and rose gold tones reflecting off the pristine white snow. The scene captures a profound, emotional moment of a proposal, characterized by luxury minimalism and vast whitespace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCv6vO9SJEynUllpN4JJm4zupEs5RLZKND_KWKPyYsbkl14jMpT_MKnUNgvU8mre6cRaJhJazVsuVchVb07eeltStQcgYOWRFNR2LX9irSV7efw5bm0B9-Mec18EdzHZEGGs-iStL_K04D7ek_U_v5sH7ixJNSwUcMoJbLX4lAjo7iG2873AZDOTIVIHC17aIJvFQoD7bPTCYf86apCd3AQlTocdxEIZ4ie-BiNQtP1-PUFxOdtWzA_h71S8iZGr0qJj5YCR2zKwy4e"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="bg-surface-container-low py-stack-lg" id="gallery">
+<div class="max-w-container-max mx-auto px-margin-mobile">
+<div class="text-center mb-16 reveal">
+<h2 class="font-display-lg text-headline-lg text-primary mb-4">Khoảnh Khắc Kỷ Niệm</h2>
+<p class="font-body-lg text-on-surface-variant italic">Những mảnh ghép của tình yêu...</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+<div class="group relative overflow-hidden aspect-[4/5] p-3 bg-white shadow-md rounded-lg transform -rotate-1 hover:rotate-0 transition-transform duration-500 border border-primary/5">
+<img class="w-full h-full object-cover" data-alt="A high-fashion wedding photography shot in a minimalist studio. A bride in a sleek, architectural white gown standing against a textured sage green background. The lighting is soft and directional, highlighting the premium fabric textures and the sophisticated, serene mood of the composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4GRdsZeFe6fsdKVBa7mtFWcc_rFEBLwcq6vO7xAtNfnhkS0lcIg9qM6_iKWiiCmEi8A5k23C3IfR4j8lbhJHX-_kNESUihYaS19kHUORPehvBuKapEboIvdsZ_2rHSBh9lzRsLksk-fIbGyXp9RLhvM5buh-GIkFER5GPT8R_07jWnEfbg6uDc2NINBFtBEzzt4qs9lmVtHuNgl5lSkO7-59pnqAOQeZKYeokFf7uGTi5PgwXrrDNSPmZZuwGpPicU7oNSQeWWPSs"/>
+</div>
+<div class="group relative overflow-hidden aspect-[4/5] p-3 bg-white shadow-md rounded-lg transform rotate-2 hover:rotate-0 transition-transform duration-500 border border-primary/5 mt-8 md:mt-12">
+<img class="w-full h-full object-cover" data-alt="A close-up, editorial detail shot of two elegant hands intertwined. One hand features a minimalist gold wedding band. The lighting is bright and airy, with a soft-focus background of delicate white florals. The aesthetic is clean, luxurious, and deeply romantic, focusing on tactile elegance and fine jewelry details." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuK8yRSXzk9MtvNZ6e4qywxBVt44raM7RQR-xpsvtJGapMVY8UE_JXB7THKknP_4F0UdlXryJRB2guoWECMzRwvF1iK3m3U0Kyp_CvJ8JUyT9l1dR86HFD7EmMLGvTHhcSFuTHimady8Ql51LQB6sKopsWnhDSB5nIp_D7ECRD_YRt1en65Qu3uCgcs8Sqm67VdwwMQxDQ37NzWIi1TPwbTrlXhGNExFSFrsJZFxXbC94SbFyMQ_tDwN9jUfNzC-mlGO-bF9w_jr6g"/>
+</div>
+<div class="group relative overflow-hidden aspect-[4/5] p-3 bg-white shadow-md rounded-lg transform -rotate-2 hover:rotate-0 transition-transform duration-500 border border-primary/5">
+<img class="w-full h-full object-crop" data-alt="A wide-angle, cinematic shot of a luxury outdoor wedding reception setup at dusk. Long banquet tables are dressed in cream linens with sage green runners and gold candelabras. The lighting is warm and golden, casting long shadows. The overall feel is one of sophisticated celebration and premium event coordination." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5E35yx0RoPK0LQ7FwhT0yyR-l7Ptdbp6UYn-4XXAf5qy_qZPzJ8dklBZ8LOVWq1VRY5XcKPDnglUxuusgpUuxHtvYofo2jb4gDRJb6XXDwGWTteLjoM0QQRdUmbOFN5LXdzPA02T-qwdBqRjUOnorizuQPhHuMQ_oZBUg6auWY5Q0n2nW4lLN97dvgkv7ugJM08xsRoLiJuj44cUOQideMi_DMn8OKJ9H21qGa1vaz3WgIjIADLHOaZiLDpbvQRIKgwya-EtlGeP0"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Events Section -->
+<section class="py-stack-lg px-margin-mobile max-w-container-max mx-auto" id="events">
+<div class="text-center mb-16 reveal">
+<h2 class="font-display-lg text-headline-lg text-primary mb-4">Lễ Cưới &amp; Tiệc Mừng</h2>
+</div>
+<div class="grid md:grid-cols-2 gap-12 max-w-4xl mx-auto reveal">
+<!-- Wedding Ceremony -->
+<div class="bg-white p-10 rounded-xl border border-primary/10 shadow-sm text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl text-primary">favorite</span>
+</div>
+<h3 class="font-display-lg text-headline-md text-secondary mb-6">Lễ Thành Hôn</h3>
+<div class="space-y-4 mb-8">
+<div class="flex items-center justify-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined">schedule</span>
+<p class="font-label-md">09:00 AM - 14.12.2024</p>
+</div>
+<div class="flex items-center justify-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined">location_on</span>
+<p class="font-label-md">Nhà Thờ Lớn, Hoàn Kiếm, Hà Nội</p>
+</div>
+</div>
+<button class="w-full py-3 border border-tertiary-container text-tertiary-container font-label-md uppercase tracking-widest hover:bg-tertiary-container hover:text-white transition-all">Xem Bản Đồ</button>
+</div>
+<!-- Grand Reception -->
+<div class="bg-white p-10 rounded-xl border border-primary/10 shadow-sm text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-6xl text-primary">celebration</span>
+</div>
+<h3 class="font-display-lg text-headline-md text-secondary mb-6">Tiệc Chiêu Đãi</h3>
+<div class="space-y-4 mb-8">
+<div class="flex items-center justify-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined">schedule</span>
+<p class="font-label-md">18:00 PM - 14.12.2024</p>
+</div>
+<div class="flex items-center justify-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined">location_on</span>
+<p class="font-label-md">Khách Sạn Metropole, Hà Nội</p>
+</div>
+</div>
+<button class="w-full py-3 border border-tertiary-container text-tertiary-container font-label-md uppercase tracking-widest hover:bg-tertiary-container hover:text-white transition-all">Xem Bản Đồ</button>
+</div>
+</div>
+</section>
+<!-- RSVP Section -->
+<section class="py-stack-lg bg-primary-fixed/20 relative" id="rsvp">
+<div class="max-w-4xl mx-auto px-margin-mobile">
+<div class="bg-white rounded-2xl shadow-xl overflow-hidden flex flex-col md:flex-row reveal">
+<!-- Left: Visual Side -->
+<div class="md:w-1/3 bg-primary p-12 text-white flex flex-col justify-center items-center text-center">
+<span class="material-symbols-outlined text-6xl mb-6">mail</span>
+<h2 class="font-display-lg text-headline-md mb-4">RSVP</h2>
+<p class="font-body-md opacity-80 italic">Sự hiện diện của bạn là món quà ý nghĩa nhất đối với chúng mình.</p>
+</div>
+<!-- Right: Form Side -->
+<div class="md:w-2/3 p-10 md:p-16">
+<form class="space-y-8" id="rsvpForm">
+<div>
+<label class="font-label-md text-label-md uppercase text-primary mb-2 block">Họ và Tên</label>
+<input class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-tertiary-container transition-all py-3 px-0 placeholder:italic placeholder:opacity-50 text-on-surface font-body-md" placeholder="Nhập tên của bạn..." required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<label class="font-label-md text-label-md uppercase text-primary mb-4 block">Bạn là khách của?</label>
+<div class="flex gap-6">
+<label class="flex items-center gap-2 cursor-pointer group">
+<input checked="" class="w-4 h-4 text-primary focus:ring-primary border-outline-variant" name="guest_type" type="radio"/>
+<span class="font-body-md group-hover:text-primary transition-colors">Cô Dâu</span>
+</label>
+<label class="flex items-center gap-2 cursor-pointer group">
+<input class="w-4 h-4 text-primary focus:ring-primary border-outline-variant" name="guest_type" type="radio"/>
+<span class="font-body-md group-hover:text-primary transition-colors">Chú Rể</span>
+</label>
+</div>
+</div>
+<div>
+<label class="font-label-md text-label-md uppercase text-primary mb-4 block">Số lượng khách</label>
+<select class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-tertiary-container transition-all py-3 px-0 font-body-md appearance-none">
+<option value="1">1 Người</option>
+<option value="2">2 Người</option>
+<option value="family">Cả Gia Đình</option>
+</select>
+</div>
+</div>
+<div>
+<label class="font-label-md text-label-md uppercase text-primary mb-2 block">Lời Chúc Tốt Đẹp</label>
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-tertiary-container transition-all py-3 px-0 placeholder:italic placeholder:opacity-50 text-on-surface font-body-md resize-none" placeholder="Gửi lời chúc đến Elise &amp; Julian..." rows="3"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-lg font-label-md text-label-md uppercase tracking-widest shadow-lg hover:shadow-primary/20 hover:scale-[1.01] transition-all transform duration-300" type="submit">Gửi RSVP</button>
+</form>
+<div class="hidden text-center p-12" id="successMessage">
+<span class="material-symbols-outlined text-6xl text-primary mb-6">check_circle</span>
+<h3 class="font-display-lg text-headline-md text-primary mb-2">Cảm Ơn Bạn!</h3>
+<p class="font-body-md text-on-surface-variant">Hẹn gặp bạn tại buổi lễ nhé.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-low py-stack-lg border-t border-outline-variant/30 text-center">
+<div class="flex flex-col items-center gap-6 max-w-container-max mx-auto px-margin-mobile">
+<span class="font-display-lg text-headline-md text-secondary tracking-tight">ELISE &amp; JULIAN</span>
+<div class="flex gap-8">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Lịch trình</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Quà tặng</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Di chuyển</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Liên hệ</a>
+</div>
+<p class="font-body-md text-on-surface-variant opacity-60 mt-8">© 2024 Elise &amp; Julian. Crafted with love.</p>
+</div>
+</footer>
+<script>
+        // Reveal animation on scroll
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        window.addEventListener("load", reveal);
+
+        // Countdown Timer Logic
+        const targetDate = new Date("December 14, 2024 00:00:00").getTime();
+        
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days.toString().padStart(2, '0');
+            document.getElementById("hours").innerText = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = minutes.toString().padStart(2, '0');
+            document.getElementById("seconds").innerText = seconds.toString().padStart(2, '0');
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Form Submission Interactivity
+        document.getElementById('rsvpForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.style.opacity = '0';
+            setTimeout(() => {
+                this.classList.add('hidden');
+                document.getElementById('successMessage').classList.remove('hidden');
+            }, 500);
+        });
+
+        // Mobile Menu Toggle (Mock)
+        document.querySelector('button.md\\:hidden').addEventListener('click', () => {
+            alert('Menu mở cho thiết bị di động');
+        });
+    </script>
+</body></html>
